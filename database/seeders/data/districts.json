@@ -1,0 +1,6068 @@
+[
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "ALADAĞ",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "CEYHAN",
+    "schoolCount": 129
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "ÇUKUROVA",
+    "schoolCount": 118
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "FEKE",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "İMAMOĞLU",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "KARAİSALI",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "KARATAŞ",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "KOZAN",
+    "schoolCount": 114
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "POZANTI",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "SAİMBEYLİ",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "SARIÇAM",
+    "schoolCount": 134
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "SEYHAN",
+    "schoolCount": 284
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "TUFANBEYLİ",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "YUMURTALIK",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "01",
+    "city": "Adana",
+    "district": "YÜREĞİR",
+    "schoolCount": 224
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "BESNİ",
+    "schoolCount": 142
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "ÇELİKHAN",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "GERGER",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "GÖLBAŞI",
+    "schoolCount": 60
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "KAHTA",
+    "schoolCount": 169
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "MERKEZ",
+    "schoolCount": 253
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "SAMSAT",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "SİNCİK",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "02",
+    "city": "Adıyaman",
+    "district": "TUT",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "BAŞMAKÇI",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "BAYAT",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "BOLVADİN",
+    "schoolCount": 63
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "ÇAY",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "ÇOBANLAR",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "DAZKIRI",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "DİNAR",
+    "schoolCount": 60
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "EMİRDAĞ",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "EVCİLER",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "HOCALAR",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "İHSANİYE",
+    "schoolCount": 50
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "İSCEHİSAR",
+    "schoolCount": 44
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "KIZILÖREN",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "MERKEZ",
+    "schoolCount": 231
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "SANDIKLI",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "SİNANPAŞA",
+    "schoolCount": 52
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "SULTANDAĞI",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "03",
+    "city": "Afyonkarahisar",
+    "district": "ŞUHUT",
+    "schoolCount": 46
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "DİYADİN",
+    "schoolCount": 92
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "DOĞUBAYAZIT",
+    "schoolCount": 169
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "DOĞUBEYAZIT",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "ELEŞKİRT",
+    "schoolCount": 86
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "HAMUR",
+    "schoolCount": 78
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "MERKEZ",
+    "schoolCount": 206
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "PATNOS",
+    "schoolCount": 204
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "TAŞLIÇAY",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "04",
+    "city": "Ağrı",
+    "district": "TUTAK",
+    "schoolCount": 96
+  },
+  {
+    "plateCode": "05",
+    "city": "Amasya",
+    "district": "GÖYNÜCEK",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "05",
+    "city": "Amasya",
+    "district": "GÜMÜŞHACIKÖY",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "05",
+    "city": "Amasya",
+    "district": "HAMAMÖZÜ",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "05",
+    "city": "Amasya",
+    "district": "MERKEZ",
+    "schoolCount": 116
+  },
+  {
+    "plateCode": "05",
+    "city": "Amasya",
+    "district": "MERZİFON",
+    "schoolCount": 58
+  },
+  {
+    "plateCode": "05",
+    "city": "Amasya",
+    "district": "SULUOVA",
+    "schoolCount": 50
+  },
+  {
+    "plateCode": "05",
+    "city": "Amasya",
+    "district": "TASOVA",
+    "schoolCount": 3
+  },
+  {
+    "plateCode": "05",
+    "city": "Amasya",
+    "district": "TAŞOVA",
+    "schoolCount": 36
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "AKYURT",
+    "schoolCount": 35
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "ALTINDAĞ",
+    "schoolCount": 180
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "AYAŞ",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "BALA",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "BEYPAZARI",
+    "schoolCount": 34
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "ÇAMLIDERE",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "ÇANKAYA",
+    "schoolCount": 247
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "ÇUBUK",
+    "schoolCount": 59
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "ELMADAĞ",
+    "schoolCount": 46
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "ETİMESGUT",
+    "schoolCount": 143
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "EVREN",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "GÖLBAŞI",
+    "schoolCount": 78
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "GÜDÜL",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "HAYMANA",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "KAHRAMANKAZAN",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "KALECİK",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "KEÇİÖREN",
+    "schoolCount": 214
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "KIZILCAHAMAM",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "MAMAK",
+    "schoolCount": 220
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "NALLIHAN",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "POLATLI",
+    "schoolCount": 70
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "PURSAKLAR",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "SİNCAN",
+    "schoolCount": 167
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "ŞEREFLİKOÇHİSAR",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "06",
+    "city": "Ankara",
+    "district": "YENİMAHALLE",
+    "schoolCount": 193
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "AKSEKİ",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "AKSU",
+    "schoolCount": 74
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "ALANYA",
+    "schoolCount": 185
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "DEMRE",
+    "schoolCount": 31
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "DÖŞEMEALTI",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "ELMALI",
+    "schoolCount": 40
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "FİNİKE",
+    "schoolCount": 42
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "GAZİPAŞA",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "GÜNDOĞMUŞ",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "İBRADI",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "İBRADİ",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "KAŞ",
+    "schoolCount": 63
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "KEMER",
+    "schoolCount": 31
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "KEPEZ",
+    "schoolCount": 208
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "KONYAALTI",
+    "schoolCount": 59
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "KORKUTELİ",
+    "schoolCount": 61
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "KUMLUCA",
+    "schoolCount": 60
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "MANAVGAT",
+    "schoolCount": 148
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "MURATPAŞA",
+    "schoolCount": 122
+  },
+  {
+    "plateCode": "07",
+    "city": "Antalya",
+    "district": "SERİK",
+    "schoolCount": 97
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "ARDANUÇ",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "ARHAVİ",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "BORÇKA",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "HOPA",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "KEMALPAŞA",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "MERKEZ",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "MURGUL",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "ŞAVŞAT",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "08",
+    "city": "Artvin",
+    "district": "YUSUFELİ",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "BOZDOĞAN",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "BUHARKENT",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "ÇİNE",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "DİDİM",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "EFELER",
+    "schoolCount": 134
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "GERMENCİK",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "INCİRLİOVA",
+    "schoolCount": 3
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "İNCİRLİOVA",
+    "schoolCount": 40
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "KARACASU",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "KARPUZLU",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "KOÇARLI",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "KÖŞK",
+    "schoolCount": 31
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "KUŞADASI",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "KUYUCAK",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "NAZİLLİ",
+    "schoolCount": 92
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "SÖKE",
+    "schoolCount": 89
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "SULTANHİSAR",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "09",
+    "city": "Aydın",
+    "district": "YENİPAZAR",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "ALTIEYLÜL",
+    "schoolCount": 86
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "AYVALIK",
+    "schoolCount": 45
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "BALYA",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "BANDIRMA",
+    "schoolCount": 70
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "BİGADİÇ",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "BURHANİYE",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 2
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "DURSUNBEY",
+    "schoolCount": 34
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "EDREMİT",
+    "schoolCount": 79
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "ERDEK",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "GÖMEÇ",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "GÖNEN",
+    "schoolCount": 40
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "HAVRAN",
+    "schoolCount": 34
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "İVRİNDİ",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "KARESİ",
+    "schoolCount": 93
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "KEPSUT",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "MANYAS",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "MARMARA",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "SAVAŞTEPE",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "SINDIRGI",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "10",
+    "city": "Balıkesir",
+    "district": "SUSURLUK",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "11",
+    "city": "Bilecik",
+    "district": "BOZÜYÜK",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "11",
+    "city": "Bilecik",
+    "district": "GÖLPAZARI",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "11",
+    "city": "Bilecik",
+    "district": "İNHİSAR",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "11",
+    "city": "Bilecik",
+    "district": "MERKEZ",
+    "schoolCount": 52
+  },
+  {
+    "plateCode": "11",
+    "city": "Bilecik",
+    "district": "OSMANELİ",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "11",
+    "city": "Bilecik",
+    "district": "PAZARYERİ",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "11",
+    "city": "Bilecik",
+    "district": "SÖĞÜT",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "11",
+    "city": "Bilecik",
+    "district": "YENİPAZAR",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "12",
+    "city": "Bingöl",
+    "district": "ADAKLI",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "12",
+    "city": "Bingöl",
+    "district": "GENÇ",
+    "schoolCount": 42
+  },
+  {
+    "plateCode": "12",
+    "city": "Bingöl",
+    "district": "KARLIOVA",
+    "schoolCount": 70
+  },
+  {
+    "plateCode": "12",
+    "city": "Bingöl",
+    "district": "KIĞI",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "12",
+    "city": "Bingöl",
+    "district": "MERKEZ",
+    "schoolCount": 175
+  },
+  {
+    "plateCode": "12",
+    "city": "Bingöl",
+    "district": "SOLHAN",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "12",
+    "city": "Bingöl",
+    "district": "YAYLADERE",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "12",
+    "city": "Bingöl",
+    "district": "YEDİSU",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "13",
+    "city": "Bitlis",
+    "district": "ADİLCEVAZ",
+    "schoolCount": 76
+  },
+  {
+    "plateCode": "13",
+    "city": "Bitlis",
+    "district": "AHLAT",
+    "schoolCount": 78
+  },
+  {
+    "plateCode": "13",
+    "city": "Bitlis",
+    "district": "GÜROYMAK",
+    "schoolCount": 97
+  },
+  {
+    "plateCode": "13",
+    "city": "Bitlis",
+    "district": "HİZAN",
+    "schoolCount": 140
+  },
+  {
+    "plateCode": "13",
+    "city": "Bitlis",
+    "district": "MERKEZ",
+    "schoolCount": 149
+  },
+  {
+    "plateCode": "13",
+    "city": "Bitlis",
+    "district": "MUTKİ",
+    "schoolCount": 113
+  },
+  {
+    "plateCode": "13",
+    "city": "Bitlis",
+    "district": "TATVAN",
+    "schoolCount": 118
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "DÖRTDİVAN",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "GEREDE",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "GÖYNÜK",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "KIBRISCIK",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "MENGEN",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "MERKEZ",
+    "schoolCount": 105
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "MUDURNU",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "SEBEN",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "14",
+    "city": "Bolu",
+    "district": "YENİÇAĞA",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "AĞLASUN",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "ALTINYAYLA",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "BUCAK",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "CAVDIR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "ÇAVDIR",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "ÇELTİKCİ",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "ÇELTİKÇİ",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "GÖLHİSAR",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "KARAMANLI",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "KEMER",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "MERKEZ",
+    "schoolCount": 84
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "TEFENNİ",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "15",
+    "city": "Burdur",
+    "district": "YEŞİLOVA",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "BÜYÜKORHAN",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "GEMLİK",
+    "schoolCount": 51
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "GÜRSU",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "HARMANCIK",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "İNEGÖL",
+    "schoolCount": 140
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "İZNİK",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "KARACABEY",
+    "schoolCount": 57
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "KELES",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "KESTEL",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "MUDANYA",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "MUSTAFAKEMALPASA",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "MUSTAFAKEMALPAŞA",
+    "schoolCount": 60
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "NİLÜFER",
+    "schoolCount": 151
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "ORHANELİ",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "ORHANGAZİ",
+    "schoolCount": 44
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "OSMANGAZİ",
+    "schoolCount": 262
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "YENİSEHİR",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "YENİŞEHİR",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "16",
+    "city": "Bursa",
+    "district": "YILDIRIM",
+    "schoolCount": 167
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "AYVACIK",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "BAYRAMİÇ",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "BİGA",
+    "schoolCount": 57
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "BOZCAADA",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "ÇAN",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "ECEABAT",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "EZİNE",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "GELİBOLU",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "GÖKÇEADA",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "LAPSEKİ",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "MERKEZ",
+    "schoolCount": 76
+  },
+  {
+    "plateCode": "17",
+    "city": "Çanakkale",
+    "district": "YENİCE",
+    "schoolCount": 31
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "ATKARACALAR",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "BAYRAMÖREN",
+    "schoolCount": 3
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "ÇERKEŞ",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "ELDİVAN",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "ILGAZ",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "KIZILIRMAK",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "KORGUN",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "KURŞUNLU",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "MERKEZ",
+    "schoolCount": 69
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "ORTA",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "ŞABANÖZÜ",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "18",
+    "city": "Çankırı",
+    "district": "YAPRAKLI",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "ALACA",
+    "schoolCount": 41
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "BAYAT",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "BOĞAZKALE",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "DODURGA",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "İSKİLİP",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "KARGI",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "LAÇİN",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "MECİTÖZÜ",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "MERKEZ",
+    "schoolCount": 147
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "OĞUZLAR",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "ORTAKÖY",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "OSMANCIK",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "SUNGURLU",
+    "schoolCount": 57
+  },
+  {
+    "plateCode": "19",
+    "city": "Çorum",
+    "district": "UĞURLUDAĞ",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "ACIPAYAM",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "BABADAĞ",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "BAKLAN",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "BEKİLLİ",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "BEYAĞAÇ",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "BOZKURT",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "BULDAN",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "ÇAL",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "ÇAMELİ",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "ÇARDAK",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "ÇİVRİL",
+    "schoolCount": 65
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "GÜNEY",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "HONAZ",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "KALE",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "MERKEZEFENDİ",
+    "schoolCount": 143
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "PAMUKKALE",
+    "schoolCount": 138
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "SARAYKÖY",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "SERİNHİSAR",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "20",
+    "city": "Denizli",
+    "district": "TAVAS",
+    "schoolCount": 51
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "BAĞLAR",
+    "schoolCount": 151
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "BİSMİL",
+    "schoolCount": 136
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 2
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "ÇERMİK",
+    "schoolCount": 90
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "ÇINAR",
+    "schoolCount": 134
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "ÇÜNGÜŞ",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "DİCLE",
+    "schoolCount": 75
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "EĞİL",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "ERGANİ",
+    "schoolCount": 169
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "HANİ",
+    "schoolCount": 49
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "HAZRO",
+    "schoolCount": 50
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "KAYAPINAR",
+    "schoolCount": 161
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "KOCAKÖY",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "KULP",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "LİCE",
+    "schoolCount": 41
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "SİLVAN",
+    "schoolCount": 145
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "SUR",
+    "schoolCount": 123
+  },
+  {
+    "plateCode": "21",
+    "city": "Diyarbakır",
+    "district": "YENİŞEHİR",
+    "schoolCount": 159
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "ENEZ",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "HAVSA",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "İPSALA",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "KEŞAN",
+    "schoolCount": 55
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "LALAPAŞA",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "MERİÇ",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "MERKEZ",
+    "schoolCount": 84
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "SÜLOĞLU",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "22",
+    "city": "Edirne",
+    "district": "UZUNKÖPRÜ",
+    "schoolCount": 45
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "AGIN",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "AĞIN",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "ALACAKAYA",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "ARICAK",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "BASKİL",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "KARAKOÇAN",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "KEBAN",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "KOVANCILAR",
+    "schoolCount": 53
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "MADEN",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "MERKEZ",
+    "schoolCount": 235
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "PALU",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "23",
+    "city": "Elazığ",
+    "district": "SİVRİCE",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "ÇAYIRLI",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "ILIÇ",
+    "schoolCount": 2
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "İLİÇ",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "KEMAH",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "KEMALİYE",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "MERKEZ",
+    "schoolCount": 137
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "OTLUKBELİ",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "REFAHİYE",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "TERCAN",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "24",
+    "city": "Erzincan",
+    "district": "ÜZÜMLÜ",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "AŞKALE",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "AZİZİYE",
+    "schoolCount": 64
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "ÇAT",
+    "schoolCount": 58
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "HINIS",
+    "schoolCount": 84
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "HORASAN",
+    "schoolCount": 118
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "İSPİR",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "KARAÇOBAN",
+    "schoolCount": 58
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "KARAYAZI",
+    "schoolCount": 122
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "KÖPRÜKÖY",
+    "schoolCount": 54
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "NARMAN",
+    "schoolCount": 35
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "OLTU",
+    "schoolCount": 35
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "OLUR",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "PALANDÖKEN",
+    "schoolCount": 103
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "PASİNLER",
+    "schoolCount": 81
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "PAZARYOLU",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "ŞENKAYA",
+    "schoolCount": 52
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "TEKMAN",
+    "schoolCount": 90
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "TORTUM",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "UZUNDERE",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "25",
+    "city": "Erzurum",
+    "district": "YAKUTİYE",
+    "schoolCount": 136
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "ALPU",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "BEYLİKOVA",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "ÇİFTELER",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "GÜNYÜZÜ",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "HAN",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "İNÖNÜ",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "MAHMUDİYE",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "MİHALGAZİ",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "MİHALIÇÇIK",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "ODUNPAZARI",
+    "schoolCount": 139
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "SARICAKAYA",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "SEYİTGAZİ",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "SİVRİHİSAR",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "26",
+    "city": "Eskişehir",
+    "district": "TEPEBAŞI",
+    "schoolCount": 136
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "ARABAN",
+    "schoolCount": 59
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "İSLAHİYE",
+    "schoolCount": 119
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "KARKAMIŞ",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "NİZİP",
+    "schoolCount": 166
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "NURDAĞI",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "OĞUZELİ",
+    "schoolCount": 44
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "ŞAHİNBEY",
+    "schoolCount": 391
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "ŞEHİTKAMİL",
+    "schoolCount": 442
+  },
+  {
+    "plateCode": "27",
+    "city": "Gaziantep",
+    "district": "YAVUZELİ",
+    "schoolCount": 51
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "ALUCRA",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "BULANCAK",
+    "schoolCount": 53
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "ÇAMOLUK",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "ÇANAKÇI",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "DERELİ",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "DOĞANKENT",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "ESPİYE",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "EYNESİL",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "GÖRELE",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "GÜCE",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "KEŞAP",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "MERKEZ",
+    "schoolCount": 74
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "PİRAZİZ",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "ŞEBİNKARAHİSAR",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "TİREBOLU",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "28",
+    "city": "Giresun",
+    "district": "YAĞLIDERE",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "29",
+    "city": "Gümüşhane",
+    "district": "KELKİT",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "29",
+    "city": "Gümüşhane",
+    "district": "KÖSE",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "29",
+    "city": "Gümüşhane",
+    "district": "KÜRTÜN",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "29",
+    "city": "Gümüşhane",
+    "district": "MERKEZ",
+    "schoolCount": 55
+  },
+  {
+    "plateCode": "29",
+    "city": "Gümüşhane",
+    "district": "ŞİRAN",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "29",
+    "city": "Gümüşhane",
+    "district": "TORUL",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "30",
+    "city": "Hakkari",
+    "district": "ÇUKURCA",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "30",
+    "city": "Hakkari",
+    "district": "DERECİK",
+    "schoolCount": 49
+  },
+  {
+    "plateCode": "30",
+    "city": "Hakkari",
+    "district": "MERKEZ",
+    "schoolCount": 121
+  },
+  {
+    "plateCode": "30",
+    "city": "Hakkari",
+    "district": "ŞEMDİNLİ",
+    "schoolCount": 77
+  },
+  {
+    "plateCode": "30",
+    "city": "Hakkari",
+    "district": "YÜKSEKOVA",
+    "schoolCount": 164
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "ALTINÖZÜ",
+    "schoolCount": 93
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "ANTAKYA",
+    "schoolCount": 244
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "ARSUZ",
+    "schoolCount": 97
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "BELEN",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "DEFNE",
+    "schoolCount": 104
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "DÖRTYOL",
+    "schoolCount": 81
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "ERZİN",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "HASSA",
+    "schoolCount": 83
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "İSKENDERUN",
+    "schoolCount": 134
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "KIRIKHAN",
+    "schoolCount": 122
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "KUMLU",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "PAYAS",
+    "schoolCount": 35
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "REYHANLI",
+    "schoolCount": 109
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "SAMANDAĞ",
+    "schoolCount": 94
+  },
+  {
+    "plateCode": "31",
+    "city": "Hatay",
+    "district": "YAYLADAĞI",
+    "schoolCount": 50
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "AKSU",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "ATABEY",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "EĞİRDİR",
+    "schoolCount": 46
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "GELENDOST",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "GÖNEN",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "KEÇİBORLU",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "MERKEZ",
+    "schoolCount": 159
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "SENİRKENT",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "SÜTÇÜLER",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "ŞARKIKARAAĞAÇ",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "ŞARKİKARAAĞAÇ",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "ULUBORLU",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "YALVAÇ",
+    "schoolCount": 65
+  },
+  {
+    "plateCode": "32",
+    "city": "Isparta",
+    "district": "YENİŞARBADEMLİ",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "AKDENİZ",
+    "schoolCount": 146
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "ANAMUR",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "AYDINCIK",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "BOZYAZI",
+    "schoolCount": 31
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "ÇAMLIYAYLA",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "ERDEMLİ",
+    "schoolCount": 127
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "GÜLNAR",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "MEZİTLİ",
+    "schoolCount": 74
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "MUT",
+    "schoolCount": 79
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "SİLİFKE",
+    "schoolCount": 101
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "TARSUS",
+    "schoolCount": 210
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "TOROSLAR",
+    "schoolCount": 128
+  },
+  {
+    "plateCode": "33",
+    "city": "Mersin",
+    "district": "YENİŞEHİR",
+    "schoolCount": 84
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ADALAR",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ARNAVUTKÖY",
+    "schoolCount": 101
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ATAŞEHİR",
+    "schoolCount": 88
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "AVCILAR",
+    "schoolCount": 78
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BAGCILAR",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BAĞCILAR",
+    "schoolCount": 121
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BAHCELİEVLER",
+    "schoolCount": 2
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BAHÇELİEVLER",
+    "schoolCount": 98
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BAKIRKÖY",
+    "schoolCount": 63
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BAŞAKŞEHİR",
+    "schoolCount": 111
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BAYRAMPAŞA",
+    "schoolCount": 55
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BEŞİKTAŞ",
+    "schoolCount": 64
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BEYKOZ",
+    "schoolCount": 102
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BEYLİKDÜZÜ",
+    "schoolCount": 81
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BEYOĞLU",
+    "schoolCount": 63
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "BÜYÜKÇEKMECE",
+    "schoolCount": 87
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ÇATALCA",
+    "schoolCount": 66
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ÇEKMEKÖY",
+    "schoolCount": 71
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ESENLER",
+    "schoolCount": 65
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ESENYURT",
+    "schoolCount": 124
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "EYÜPSULTAN",
+    "schoolCount": 91
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "FATİH",
+    "schoolCount": 108
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "GAZİOSMANPASA",
+    "schoolCount": 2
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "GAZİOSMANPAŞA",
+    "schoolCount": 79
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "GÜNGÖREN",
+    "schoolCount": 49
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "KADIKÖY",
+    "schoolCount": 97
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "KADİKÖY",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "KAĞITHANE",
+    "schoolCount": 84
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "KARTAL",
+    "schoolCount": 88
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "KÜÇÜKCEKMECE",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "KÜÇÜKÇEKMECE",
+    "schoolCount": 155
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "MALTEPE",
+    "schoolCount": 103
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "PENDİK",
+    "schoolCount": 172
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "SANCAKTEPE",
+    "schoolCount": 94
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "SARIYER",
+    "schoolCount": 94
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "SİLİVRİ",
+    "schoolCount": 97
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "SULTANBEYLİ",
+    "schoolCount": 85
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "SULTANGAZİ",
+    "schoolCount": 110
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ŞİLE",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ŞİŞLİ",
+    "schoolCount": 57
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "TUZLA",
+    "schoolCount": 86
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ÜMRANİYE",
+    "schoolCount": 112
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ÜSKÜDAR",
+    "schoolCount": 134
+  },
+  {
+    "plateCode": "34",
+    "city": "İstanbul",
+    "district": "ZEYTİNBURNU",
+    "schoolCount": 64
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "ALİAĞA",
+    "schoolCount": 60
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "BALÇOVA",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "BAYINDIR",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "BAYRAKLI",
+    "schoolCount": 73
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "BERGAMA",
+    "schoolCount": 78
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "BEYDAĞ",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "BORNOVA",
+    "schoolCount": 125
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "BUCA",
+    "schoolCount": 108
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "ÇEŞME",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "ÇİĞLİ",
+    "schoolCount": 64
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "DİKİLİ",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "FOÇA",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "GAZİEMİR",
+    "schoolCount": 49
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "GÜZELBAHÇE",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "KARABAĞLAR",
+    "schoolCount": 112
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "KARABURUN",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "KARŞIYAKA",
+    "schoolCount": 87
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "KEMALPAŞA",
+    "schoolCount": 74
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "KINIK",
+    "schoolCount": 31
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "KİRAZ",
+    "schoolCount": 41
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "KONAK",
+    "schoolCount": 138
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "MENDERES",
+    "schoolCount": 67
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "MENEMEN",
+    "schoolCount": 75
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "NARLIDERE",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "ÖDEMİŞ",
+    "schoolCount": 97
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "SEFERİHİSAR",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "SELÇUK",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "TİRE",
+    "schoolCount": 68
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "TORBALI",
+    "schoolCount": 101
+  },
+  {
+    "plateCode": "35",
+    "city": "İzmir",
+    "district": "URLA",
+    "schoolCount": 44
+  },
+  {
+    "plateCode": "36",
+    "city": "Kars",
+    "district": "AKYAKA",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "36",
+    "city": "Kars",
+    "district": "ARPAÇAY",
+    "schoolCount": 59
+  },
+  {
+    "plateCode": "36",
+    "city": "Kars",
+    "district": "DİGOR",
+    "schoolCount": 59
+  },
+  {
+    "plateCode": "36",
+    "city": "Kars",
+    "district": "KAĞIZMAN",
+    "schoolCount": 107
+  },
+  {
+    "plateCode": "36",
+    "city": "Kars",
+    "district": "MERKEZ",
+    "schoolCount": 150
+  },
+  {
+    "plateCode": "36",
+    "city": "Kars",
+    "district": "SARIKAMIŞ",
+    "schoolCount": 110
+  },
+  {
+    "plateCode": "36",
+    "city": "Kars",
+    "district": "SELİM",
+    "schoolCount": 74
+  },
+  {
+    "plateCode": "36",
+    "city": "Kars",
+    "district": "SUSUZ",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "ABANA",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "AĞLI",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "ARAÇ",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "AZDAVAY",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "BOZKURT",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "CATALZEYTİN",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "CİDE",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "ÇATALZEYTİN",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "DADAY",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "DEVREKANİ",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "DOĞANYURT",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "HANÖNÜ",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "İHSANGAZİ",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "İNEBOLU",
+    "schoolCount": 31
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "KÜRE",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "MERKEZ",
+    "schoolCount": 93
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "PINARBAŞI",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "SEYDİLER",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "ŞENPAZAR",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "TAŞKÖPRÜ",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "37",
+    "city": "Kastamonu",
+    "district": "TOSYA",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "AKKIŞLA",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "BÜNYAN",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "DEVELİ",
+    "schoolCount": 101
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "FELAHİYE",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "HACILAR",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "İNCESU",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "KOCASİNAN",
+    "schoolCount": 209
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "MELİKGAZİ",
+    "schoolCount": 251
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "ÖZVATAN",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "PINARBAŞI",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "SARIOĞLAN",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "SARIZ",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "TALAS",
+    "schoolCount": 83
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "TOMARZA",
+    "schoolCount": 42
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "YAHYALI",
+    "schoolCount": 54
+  },
+  {
+    "plateCode": "38",
+    "city": "Kayseri",
+    "district": "YEŞİLHİSAR",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "39",
+    "city": "Kırklareli",
+    "district": "BABAESKİ",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "39",
+    "city": "Kırklareli",
+    "district": "DEMİRKÖY",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "39",
+    "city": "Kırklareli",
+    "district": "KOFÇAZ",
+    "schoolCount": 3
+  },
+  {
+    "plateCode": "39",
+    "city": "Kırklareli",
+    "district": "LÜLEBURGAZ",
+    "schoolCount": 76
+  },
+  {
+    "plateCode": "39",
+    "city": "Kırklareli",
+    "district": "MERKEZ",
+    "schoolCount": 68
+  },
+  {
+    "plateCode": "39",
+    "city": "Kırklareli",
+    "district": "PEHLİVANKÖY",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "39",
+    "city": "Kırklareli",
+    "district": "PINARHİSAR",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "39",
+    "city": "Kırklareli",
+    "district": "VİZE",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "40",
+    "city": "Kırşehir",
+    "district": "AKÇAKENT",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "40",
+    "city": "Kırşehir",
+    "district": "AKPINAR",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "40",
+    "city": "Kırşehir",
+    "district": "BOZTEPE",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "40",
+    "city": "Kırşehir",
+    "district": "ÇİÇEKDAĞI",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "40",
+    "city": "Kırşehir",
+    "district": "KAMAN",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "40",
+    "city": "Kırşehir",
+    "district": "MERKEZ",
+    "schoolCount": 110
+  },
+  {
+    "plateCode": "40",
+    "city": "Kırşehir",
+    "district": "MUCUR",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "BAŞİSKELE",
+    "schoolCount": 68
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "ÇAYIROVA",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "DARICA",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "DERİNCE",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "DİLOVASI",
+    "schoolCount": 40
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "GEBZE",
+    "schoolCount": 139
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "GÖLCÜK",
+    "schoolCount": 76
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "İZMİT",
+    "schoolCount": 143
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "KANDIRA",
+    "schoolCount": 49
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "KARAMÜRSEL",
+    "schoolCount": 31
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "KARTEPE",
+    "schoolCount": 88
+  },
+  {
+    "plateCode": "41",
+    "city": "Kocaeli",
+    "district": "KÖRFEZ",
+    "schoolCount": 72
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "AHIRLI",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "AKÖREN",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "AKŞEHİR",
+    "schoolCount": 84
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "ALTINEKİN",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "BEYŞEHİR",
+    "schoolCount": 78
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "BOZKIR",
+    "schoolCount": 46
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 2
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "CİHANBEYLİ",
+    "schoolCount": 74
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "ÇELTİK",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "ÇUMRA",
+    "schoolCount": 92
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "DERBENT",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "DEREBUCAK",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "DOĞANHİSAR",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "EMİRGAZİ",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "EREĞLİ",
+    "schoolCount": 112
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "GÜNEYSINIR",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "HADIM",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "HADİM",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "HALKAPINAR",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "HÜYÜK",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "ILGIN",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "KADINHANI",
+    "schoolCount": 52
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "KARAPINAR",
+    "schoolCount": 63
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "KARATAY",
+    "schoolCount": 161
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "KULU",
+    "schoolCount": 65
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "MERAM",
+    "schoolCount": 172
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "SARAYÖNÜ",
+    "schoolCount": 36
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "SELÇUKLU",
+    "schoolCount": 208
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "SEYDİŞEHİR",
+    "schoolCount": 66
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "TAŞKENT",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "TUZLUKÇU",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "YALIHÜYÜK",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "42",
+    "city": "Konya",
+    "district": "YUNAK",
+    "schoolCount": 41
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "ALTINTAŞ",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "ASLANAPA",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "ÇAVDARHİSAR",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "DOMANİÇ",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "DUMLUPINAR",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "EMET",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "GEDİZ",
+    "schoolCount": 57
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "HİSARCIK",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "MERKEZ",
+    "schoolCount": 155
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "PAZARLAR",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "SİMAV",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "ŞAPHANE",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "43",
+    "city": "Kütahya",
+    "district": "TAVŞANLI",
+    "schoolCount": 72
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "AKÇADAĞ",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "ARAPGİR",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "ARGUVAN",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "BATTALGAZİ",
+    "schoolCount": 192
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "DARENDE",
+    "schoolCount": 44
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "DOĞANŞEHİR",
+    "schoolCount": 51
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "DOĞANYOL",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "HEKİMHAN",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "KALE",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "KULUNCAK",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "PÖTÜRGE",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "PÜTÜRGE",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "YAZIHAN",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "44",
+    "city": "Malatya",
+    "district": "YEŞİLYURT",
+    "schoolCount": 223
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "AHMETLİ",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "AKHİSAR",
+    "schoolCount": 109
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "ALAŞEHİR",
+    "schoolCount": 91
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "DEMİRCİ",
+    "schoolCount": 49
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "GÖLMARMARA",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "GÖRDES",
+    "schoolCount": 42
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "KIRKAĞAÇ",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "KÖPRÜBAŞI",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "KULA",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "SALİHLİ",
+    "schoolCount": 108
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "SARIGÖL",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "SARUHANLI",
+    "schoolCount": 49
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "SELENDİ",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "SOMA",
+    "schoolCount": 75
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "ŞEHZADELER",
+    "schoolCount": 64
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "TURGUTLU",
+    "schoolCount": 89
+  },
+  {
+    "plateCode": "45",
+    "city": "Manisa",
+    "district": "YUNUSEMRE",
+    "schoolCount": 116
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "AFŞİN",
+    "schoolCount": 97
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "ANDIRIN",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "ÇAĞLAYANCERİT",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "ÇAĞLIYANCERİT",
+    "schoolCount": 2
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "DULKADİROĞLU",
+    "schoolCount": 164
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "EKİNÖZÜ",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "ELBİSTAN",
+    "schoolCount": 116
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "GÖKSUN",
+    "schoolCount": 63
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "NURHAK",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "ONİKİŞUBAT",
+    "schoolCount": 276
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "PAZARCIK",
+    "schoolCount": 79
+  },
+  {
+    "plateCode": "46",
+    "city": "Kahramanmaraş",
+    "district": "TÜRKOĞLU",
+    "schoolCount": 91
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "ARTUKLU",
+    "schoolCount": 207
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "DARGEÇİT",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "DERİK",
+    "schoolCount": 147
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "KIZILTEPE",
+    "schoolCount": 283
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "MAZIDAĞI",
+    "schoolCount": 78
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "MİDYAT",
+    "schoolCount": 154
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "NUSAYBİN",
+    "schoolCount": 115
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "ÖMERLİ",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "SAVUR",
+    "schoolCount": 64
+  },
+  {
+    "plateCode": "47",
+    "city": "Mardin",
+    "district": "YEŞİLLİ",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "BODRUM",
+    "schoolCount": 79
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "DALAMAN",
+    "schoolCount": 34
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "DATÇA",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "FETHİYE",
+    "schoolCount": 82
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "KAVAKLIDERE",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "KÖYCEĞİZ",
+    "schoolCount": 51
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "MARMARİS",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "MENTEŞE",
+    "schoolCount": 82
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "MİLAS",
+    "schoolCount": 125
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "ORTACA",
+    "schoolCount": 36
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "SEYDİKEMER",
+    "schoolCount": 66
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "ULA",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "48",
+    "city": "Muğla",
+    "district": "YATAĞAN",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "49",
+    "city": "Muş",
+    "district": "BULANIK",
+    "schoolCount": 155
+  },
+  {
+    "plateCode": "49",
+    "city": "Muş",
+    "district": "HASKÖY",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "49",
+    "city": "Muş",
+    "district": "KORKUT",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "49",
+    "city": "Muş",
+    "district": "MALAZGİRT",
+    "schoolCount": 125
+  },
+  {
+    "plateCode": "49",
+    "city": "Muş",
+    "district": "MERKEZ",
+    "schoolCount": 244
+  },
+  {
+    "plateCode": "49",
+    "city": "Muş",
+    "district": "VARTO",
+    "schoolCount": 66
+  },
+  {
+    "plateCode": "50",
+    "city": "Nevşehir",
+    "district": "ACIGÖL",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "50",
+    "city": "Nevşehir",
+    "district": "AVANOS",
+    "schoolCount": 42
+  },
+  {
+    "plateCode": "50",
+    "city": "Nevşehir",
+    "district": "DERİNKUYU",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "50",
+    "city": "Nevşehir",
+    "district": "GÜLŞEHİR",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "50",
+    "city": "Nevşehir",
+    "district": "HACIBEKTAŞ",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "50",
+    "city": "Nevşehir",
+    "district": "KOZAKLI",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "50",
+    "city": "Nevşehir",
+    "district": "MERKEZ",
+    "schoolCount": 111
+  },
+  {
+    "plateCode": "50",
+    "city": "Nevşehir",
+    "district": "ÜRGÜP",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "51",
+    "city": "Niğde",
+    "district": "ALTUNHİSAR",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "51",
+    "city": "Niğde",
+    "district": "BOR",
+    "schoolCount": 72
+  },
+  {
+    "plateCode": "51",
+    "city": "Niğde",
+    "district": "ÇAMARDI",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "51",
+    "city": "Niğde",
+    "district": "ÇİFTLİK",
+    "schoolCount": 40
+  },
+  {
+    "plateCode": "51",
+    "city": "Niğde",
+    "district": "MERKEZ",
+    "schoolCount": 179
+  },
+  {
+    "plateCode": "51",
+    "city": "Niğde",
+    "district": "ULUKIŞLA",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "AKKUŞ",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "ALTINORDU",
+    "schoolCount": 110
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "AYBASTI",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "ÇAMAŞ",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "ÇATALPINAR",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "ÇAYBAŞI",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "FATSA",
+    "schoolCount": 75
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "GÖLKÖY",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "GÜLYALI",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "GÜRGENTEPE",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "İKİZCE",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "KABADÜZ",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "KABATAŞ",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "KORGAN",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "KUMRU",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "MESUDİYE",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "PERŞEMBE",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "ULUBEY",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "52",
+    "city": "Ordu",
+    "district": "ÜNYE",
+    "schoolCount": 72
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "ARDEŞEN",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "ÇAMLIHEMŞİN",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "ÇAYELİ",
+    "schoolCount": 34
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "DEREPAZARI",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "FINDIKLI",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "GÜNEYSU",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "HEMŞİN",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "İKİZDERE",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "İYİDERE",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "KALKANDERE",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "MERKEZ",
+    "schoolCount": 87
+  },
+  {
+    "plateCode": "53",
+    "city": "Rize",
+    "district": "PAZAR",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "ADAPAZARI",
+    "schoolCount": 126
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "AKYAZI",
+    "schoolCount": 89
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "ARİFİYE",
+    "schoolCount": 41
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "ERENLER",
+    "schoolCount": 49
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "FERİZLİ",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "GEYVE",
+    "schoolCount": 44
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "HENDEK",
+    "schoolCount": 71
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "KARAPÜRÇEK",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "KARASU",
+    "schoolCount": 58
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "KAYNARCA",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "KOCAALİ",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "PAMUKOVA",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "SAPANCA",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "SERDİVAN",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "SÖĞÜTLÜ",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "54",
+    "city": "Sakarya",
+    "district": "TARAKLI",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "ALAÇAM",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "ASARCIK",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "ATAKUM",
+    "schoolCount": 80
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "AYVACIK",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "BAFRA",
+    "schoolCount": 87
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "CANİK",
+    "schoolCount": 59
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "ÇARŞAMBA",
+    "schoolCount": 101
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "HAVZA",
+    "schoolCount": 44
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "İLKADIM",
+    "schoolCount": 110
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "KAVAK",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "LADİK",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "ONDOKUZMAYIS",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "SALIPAZARI",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "TEKKEKÖY",
+    "schoolCount": 55
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "TERME",
+    "schoolCount": 53
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "VEZİRKÖPRÜ",
+    "schoolCount": 142
+  },
+  {
+    "plateCode": "55",
+    "city": "Samsun",
+    "district": "YAKAKENT",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "56",
+    "city": "Siirt",
+    "district": "BAYKAN",
+    "schoolCount": 61
+  },
+  {
+    "plateCode": "56",
+    "city": "Siirt",
+    "district": "ERUH",
+    "schoolCount": 50
+  },
+  {
+    "plateCode": "56",
+    "city": "Siirt",
+    "district": "KURTALAN",
+    "schoolCount": 115
+  },
+  {
+    "plateCode": "56",
+    "city": "Siirt",
+    "district": "MERKEZ",
+    "schoolCount": 150
+  },
+  {
+    "plateCode": "56",
+    "city": "Siirt",
+    "district": "PERVARİ",
+    "schoolCount": 81
+  },
+  {
+    "plateCode": "56",
+    "city": "Siirt",
+    "district": "SİRVAN",
+    "schoolCount": 3
+  },
+  {
+    "plateCode": "56",
+    "city": "Siirt",
+    "district": "ŞİRVAN",
+    "schoolCount": 79
+  },
+  {
+    "plateCode": "56",
+    "city": "Siirt",
+    "district": "TİLLO",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "AYANCIK",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "BOYABAT",
+    "schoolCount": 42
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "DİKMEN",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "DURAĞAN",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "ERFELEK",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "GERZE",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "MERKEZ",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "SARAYDÜZÜ",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "57",
+    "city": "Sinop",
+    "district": "TÜRKELİ",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "AKINCILAR",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "ALTINYAYLA",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "DİVRİĞİ",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "DOĞANŞAR",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "GEMEREK",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "GÖLOVA",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "GÜRÜN",
+    "schoolCount": 45
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "HAFİK",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "İMRANLI",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "KANGAL",
+    "schoolCount": 30
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "KOYULHİSAR",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "MERKEZ",
+    "schoolCount": 243
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "SUŞEHRİ",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "ŞARKIŞLA",
+    "schoolCount": 45
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "ULAŞ",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "YILDIZELİ",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "58",
+    "city": "Sivas",
+    "district": "ZARA",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "ÇERKEZKÖY",
+    "schoolCount": 72
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "ÇORLU",
+    "schoolCount": 76
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "ERGENE",
+    "schoolCount": 40
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "HAYRABOLU",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "KAPAKLI",
+    "schoolCount": 47
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "MALKARA",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "MARMARA EREĞLİSİ",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "MURATLI",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "SARAY",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "SÜLEYMANPAŞA",
+    "schoolCount": 89
+  },
+  {
+    "plateCode": "59",
+    "city": "Tekirdağ",
+    "district": "ŞARKÖY",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "ALMUS",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "ARTOVA",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "BAŞÇİFTLİK",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "ERBAA",
+    "schoolCount": 94
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "MERKEZ",
+    "schoolCount": 159
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "NİKSAR",
+    "schoolCount": 59
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "PAZAR",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "REŞADİYE",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "SULUSARAY",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "TURHAL",
+    "schoolCount": 76
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "YEŞİLYURT",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "60",
+    "city": "Tokat",
+    "district": "ZİLE",
+    "schoolCount": 48
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "AKCAABAT",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "AKÇAABAT",
+    "schoolCount": 85
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "ARAKLI",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "ARSİN",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "BEŞİKDÜZÜ",
+    "schoolCount": 22
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "ÇARŞIBAŞI",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "ÇAYKARA",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "DERNEKPAZARI",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "DÜZKÖY",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "HAYRAT",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "KÖPRÜBAŞI",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "MAÇKA",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "OF",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "ORTAHİSAR",
+    "schoolCount": 156
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "SÜRMENE",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "ŞALPAZARI",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "TONYA",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "VAKFIKEBİR",
+    "schoolCount": 25
+  },
+  {
+    "plateCode": "61",
+    "city": "Trabzon",
+    "district": "YOMRA",
+    "schoolCount": 28
+  },
+  {
+    "plateCode": "62",
+    "city": "Tunceli",
+    "district": "ÇEMİŞGEZEK",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "62",
+    "city": "Tunceli",
+    "district": "HOZAT",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "62",
+    "city": "Tunceli",
+    "district": "MAZGİRT",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "62",
+    "city": "Tunceli",
+    "district": "MERKEZ",
+    "schoolCount": 40
+  },
+  {
+    "plateCode": "62",
+    "city": "Tunceli",
+    "district": "NAZİMİYE",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "62",
+    "city": "Tunceli",
+    "district": "OVACIK",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "62",
+    "city": "Tunceli",
+    "district": "PERTEK",
+    "schoolCount": 14
+  },
+  {
+    "plateCode": "62",
+    "city": "Tunceli",
+    "district": "PÜLÜMÜR",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "AKCAKALE",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "AKÇAKALE",
+    "schoolCount": 164
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "BİRECİK",
+    "schoolCount": 156
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "BOZOVA",
+    "schoolCount": 118
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "BÜYÜKŞEHİR",
+    "schoolCount": 1
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "CEYLANPINAR",
+    "schoolCount": 123
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "EYYÜBİYE",
+    "schoolCount": 324
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "HALFETİ",
+    "schoolCount": 93
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "HALİLİYE",
+    "schoolCount": 298
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "HARRAN",
+    "schoolCount": 194
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "HİLVAN",
+    "schoolCount": 69
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "KARAKÖPRÜ",
+    "schoolCount": 133
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "SİVEREK",
+    "schoolCount": 345
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "SURUÇ",
+    "schoolCount": 167
+  },
+  {
+    "plateCode": "63",
+    "city": "Şanlıurfa",
+    "district": "VİRANŞEHİR",
+    "schoolCount": 290
+  },
+  {
+    "plateCode": "64",
+    "city": "Uşak",
+    "district": "BANAZ",
+    "schoolCount": 46
+  },
+  {
+    "plateCode": "64",
+    "city": "Uşak",
+    "district": "EŞME",
+    "schoolCount": 36
+  },
+  {
+    "plateCode": "64",
+    "city": "Uşak",
+    "district": "KARAHALLI",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "64",
+    "city": "Uşak",
+    "district": "MERKEZ",
+    "schoolCount": 141
+  },
+  {
+    "plateCode": "64",
+    "city": "Uşak",
+    "district": "SİVASLI",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "64",
+    "city": "Uşak",
+    "district": "ULUBEY",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "BAHCESARAY",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "BAHÇESARAY",
+    "schoolCount": 46
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "BAŞKALE",
+    "schoolCount": 138
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "ÇALDIRAN",
+    "schoolCount": 129
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "ÇATAK",
+    "schoolCount": 62
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "EDREMİT",
+    "schoolCount": 145
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "ERCİŞ",
+    "schoolCount": 242
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "GEVAŞ",
+    "schoolCount": 68
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "GÜRPINAR",
+    "schoolCount": 106
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "İPEKYOLU",
+    "schoolCount": 209
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "MURADİYE",
+    "schoolCount": 85
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "ÖZALP",
+    "schoolCount": 127
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "SARAY",
+    "schoolCount": 50
+  },
+  {
+    "plateCode": "65",
+    "city": "Van",
+    "district": "TUŞBA",
+    "schoolCount": 185
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "AKDAĞMADENİ",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "AYDINCIK",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "BOĞAZLIYAN",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "ÇANDIR",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "ÇAYIRALAN",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "ÇEKEREK",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "KADIŞEHRİ",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "MERKEZ",
+    "schoolCount": 88
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "SARAYKENT",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "SARIKAYA",
+    "schoolCount": 45
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "SORGUN",
+    "schoolCount": 87
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "ŞEFAATLİ",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "YENİFAKILI",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "66",
+    "city": "Yozgat",
+    "district": "YERKÖY",
+    "schoolCount": 34
+  },
+  {
+    "plateCode": "67",
+    "city": "Zonguldak",
+    "district": "ALAPLI",
+    "schoolCount": 42
+  },
+  {
+    "plateCode": "67",
+    "city": "Zonguldak",
+    "district": "ÇAYCUMA",
+    "schoolCount": 74
+  },
+  {
+    "plateCode": "67",
+    "city": "Zonguldak",
+    "district": "DEVREK",
+    "schoolCount": 27
+  },
+  {
+    "plateCode": "67",
+    "city": "Zonguldak",
+    "district": "EREĞLİ",
+    "schoolCount": 119
+  },
+  {
+    "plateCode": "67",
+    "city": "Zonguldak",
+    "district": "GÖKÇEBEY",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "67",
+    "city": "Zonguldak",
+    "district": "KİLİMLİ",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "67",
+    "city": "Zonguldak",
+    "district": "KOZLU",
+    "schoolCount": 29
+  },
+  {
+    "plateCode": "67",
+    "city": "Zonguldak",
+    "district": "MERKEZ",
+    "schoolCount": 84
+  },
+  {
+    "plateCode": "68",
+    "city": "Aksaray",
+    "district": "AĞAÇÖREN",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "68",
+    "city": "Aksaray",
+    "district": "ESKİL",
+    "schoolCount": 60
+  },
+  {
+    "plateCode": "68",
+    "city": "Aksaray",
+    "district": "GÜLAĞAÇ",
+    "schoolCount": 32
+  },
+  {
+    "plateCode": "68",
+    "city": "Aksaray",
+    "district": "GÜZELYURT",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "68",
+    "city": "Aksaray",
+    "district": "MERKEZ",
+    "schoolCount": 254
+  },
+  {
+    "plateCode": "68",
+    "city": "Aksaray",
+    "district": "ORTAKÖY",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "68",
+    "city": "Aksaray",
+    "district": "SARIYAHŞİ",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "68",
+    "city": "Aksaray",
+    "district": "SULTANHANI",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "69",
+    "city": "Bayburt",
+    "district": "AYDINTEPE",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "69",
+    "city": "Bayburt",
+    "district": "DEMİRÖZÜ",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "69",
+    "city": "Bayburt",
+    "district": "MERKEZ",
+    "schoolCount": 103
+  },
+  {
+    "plateCode": "70",
+    "city": "Karaman",
+    "district": "AYRANCI",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "70",
+    "city": "Karaman",
+    "district": "BAŞYAYLA",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "70",
+    "city": "Karaman",
+    "district": "ERMENEK",
+    "schoolCount": 39
+  },
+  {
+    "plateCode": "70",
+    "city": "Karaman",
+    "district": "KAZIMKARABEKİR",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "70",
+    "city": "Karaman",
+    "district": "MERKEZ",
+    "schoolCount": 154
+  },
+  {
+    "plateCode": "70",
+    "city": "Karaman",
+    "district": "SARIVELİLER",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "BAHŞILI",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "BALIŞEYH",
+    "schoolCount": 8
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "ÇELEBİ",
+    "schoolCount": 4
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "DELİCE",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "KARAKEÇİLİ",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "KESKİN",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "MERKEZ",
+    "schoolCount": 119
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "SULAKYURT",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "71",
+    "city": "Kırıkkale",
+    "district": "YAHŞİHAN",
+    "schoolCount": 19
+  },
+  {
+    "plateCode": "72",
+    "city": "Batman",
+    "district": "BEŞİRİ",
+    "schoolCount": 79
+  },
+  {
+    "plateCode": "72",
+    "city": "Batman",
+    "district": "GERCÜŞ",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "72",
+    "city": "Batman",
+    "district": "HASANKEYF",
+    "schoolCount": 16
+  },
+  {
+    "plateCode": "72",
+    "city": "Batman",
+    "district": "KOZLUK",
+    "schoolCount": 161
+  },
+  {
+    "plateCode": "72",
+    "city": "Batman",
+    "district": "MERKEZ",
+    "schoolCount": 269
+  },
+  {
+    "plateCode": "72",
+    "city": "Batman",
+    "district": "SASON",
+    "schoolCount": 110
+  },
+  {
+    "plateCode": "73",
+    "city": "Şırnak",
+    "district": "BEYTÜŞŞEBAP",
+    "schoolCount": 51
+  },
+  {
+    "plateCode": "73",
+    "city": "Şırnak",
+    "district": "CİZRE",
+    "schoolCount": 132
+  },
+  {
+    "plateCode": "73",
+    "city": "Şırnak",
+    "district": "GÜÇLÜKONAK",
+    "schoolCount": 37
+  },
+  {
+    "plateCode": "73",
+    "city": "Şırnak",
+    "district": "IDİL",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "73",
+    "city": "Şırnak",
+    "district": "İDİL",
+    "schoolCount": 147
+  },
+  {
+    "plateCode": "73",
+    "city": "Şırnak",
+    "district": "MERKEZ",
+    "schoolCount": 119
+  },
+  {
+    "plateCode": "73",
+    "city": "Şırnak",
+    "district": "SİLOPİ",
+    "schoolCount": 130
+  },
+  {
+    "plateCode": "73",
+    "city": "Şırnak",
+    "district": "ULUDERE",
+    "schoolCount": 75
+  },
+  {
+    "plateCode": "74",
+    "city": "Bartın",
+    "district": "AMASRA",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "74",
+    "city": "Bartın",
+    "district": "KURUCAŞİLE",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "74",
+    "city": "Bartın",
+    "district": "MERKEZ",
+    "schoolCount": 117
+  },
+  {
+    "plateCode": "74",
+    "city": "Bartın",
+    "district": "ULUS",
+    "schoolCount": 18
+  },
+  {
+    "plateCode": "75",
+    "city": "Ardahan",
+    "district": "ÇILDIR",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "75",
+    "city": "Ardahan",
+    "district": "DAMAL",
+    "schoolCount": 10
+  },
+  {
+    "plateCode": "75",
+    "city": "Ardahan",
+    "district": "GÖLE",
+    "schoolCount": 57
+  },
+  {
+    "plateCode": "75",
+    "city": "Ardahan",
+    "district": "HANAK",
+    "schoolCount": 13
+  },
+  {
+    "plateCode": "75",
+    "city": "Ardahan",
+    "district": "MERKEZ",
+    "schoolCount": 79
+  },
+  {
+    "plateCode": "75",
+    "city": "Ardahan",
+    "district": "POSOF",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "76",
+    "city": "Iğdır",
+    "district": "ARALIK",
+    "schoolCount": 43
+  },
+  {
+    "plateCode": "76",
+    "city": "Iğdır",
+    "district": "KARAKOYUNLU",
+    "schoolCount": 33
+  },
+  {
+    "plateCode": "76",
+    "city": "Iğdır",
+    "district": "MERKEZ",
+    "schoolCount": 164
+  },
+  {
+    "plateCode": "76",
+    "city": "Iğdır",
+    "district": "TUZLUCA",
+    "schoolCount": 56
+  },
+  {
+    "plateCode": "77",
+    "city": "Yalova",
+    "district": "ALTINOVA",
+    "schoolCount": 26
+  },
+  {
+    "plateCode": "77",
+    "city": "Yalova",
+    "district": "ARMUTLU",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "77",
+    "city": "Yalova",
+    "district": "ÇINARCIK",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "77",
+    "city": "Yalova",
+    "district": "ÇİFTLİKKÖY",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "77",
+    "city": "Yalova",
+    "district": "MERKEZ",
+    "schoolCount": 76
+  },
+  {
+    "plateCode": "77",
+    "city": "Yalova",
+    "district": "TERMAL",
+    "schoolCount": 9
+  },
+  {
+    "plateCode": "78",
+    "city": "Karabük",
+    "district": "EFLANİ",
+    "schoolCount": 6
+  },
+  {
+    "plateCode": "78",
+    "city": "Karabük",
+    "district": "ESKİPAZAR",
+    "schoolCount": 11
+  },
+  {
+    "plateCode": "78",
+    "city": "Karabük",
+    "district": "MERKEZ",
+    "schoolCount": 93
+  },
+  {
+    "plateCode": "78",
+    "city": "Karabük",
+    "district": "OVACIK",
+    "schoolCount": 5
+  },
+  {
+    "plateCode": "78",
+    "city": "Karabük",
+    "district": "SAFRANBOLU",
+    "schoolCount": 51
+  },
+  {
+    "plateCode": "78",
+    "city": "Karabük",
+    "district": "YENİCE",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "79",
+    "city": "Kilis",
+    "district": "ELBEYLİ",
+    "schoolCount": 15
+  },
+  {
+    "plateCode": "79",
+    "city": "Kilis",
+    "district": "MERKEZ",
+    "schoolCount": 135
+  },
+  {
+    "plateCode": "79",
+    "city": "Kilis",
+    "district": "MUSABEYLİ",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "79",
+    "city": "Kilis",
+    "district": "POLATELİ",
+    "schoolCount": 17
+  },
+  {
+    "plateCode": "80",
+    "city": "Osmaniye",
+    "district": "BAHÇE",
+    "schoolCount": 24
+  },
+  {
+    "plateCode": "80",
+    "city": "Osmaniye",
+    "district": "DÜZİÇİ",
+    "schoolCount": 89
+  },
+  {
+    "plateCode": "80",
+    "city": "Osmaniye",
+    "district": "HASANBEYLİ",
+    "schoolCount": 7
+  },
+  {
+    "plateCode": "80",
+    "city": "Osmaniye",
+    "district": "KADİRLİ",
+    "schoolCount": 91
+  },
+  {
+    "plateCode": "80",
+    "city": "Osmaniye",
+    "district": "MERKEZ",
+    "schoolCount": 158
+  },
+  {
+    "plateCode": "80",
+    "city": "Osmaniye",
+    "district": "SUMBAS",
+    "schoolCount": 23
+  },
+  {
+    "plateCode": "80",
+    "city": "Osmaniye",
+    "district": "TOPRAKKALE",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "81",
+    "city": "Düzce",
+    "district": "AKÇAKOCA",
+    "schoolCount": 38
+  },
+  {
+    "plateCode": "81",
+    "city": "Düzce",
+    "district": "CUMAYERİ",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "81",
+    "city": "Düzce",
+    "district": "ÇİLİMLİ",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "81",
+    "city": "Düzce",
+    "district": "GÖLYAKA",
+    "schoolCount": 21
+  },
+  {
+    "plateCode": "81",
+    "city": "Düzce",
+    "district": "GÜMÜŞOVA",
+    "schoolCount": 12
+  },
+  {
+    "plateCode": "81",
+    "city": "Düzce",
+    "district": "KAYNAŞLI",
+    "schoolCount": 20
+  },
+  {
+    "plateCode": "81",
+    "city": "Düzce",
+    "district": "MERKEZ",
+    "schoolCount": 167
+  },
+  {
+    "plateCode": "81",
+    "city": "Düzce",
+    "district": "YIĞILCA",
+    "schoolCount": 13
+  }
+]
