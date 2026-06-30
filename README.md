@@ -69,6 +69,80 @@ This Laravel backend is the API and data layer of GençTek Atlas. The React/Vite
 | Commission | Supports application and moderation workflows in an assigned scope. |
 | Admin | Manages users, records, moderation, roles, and system operations. |
 
+## Etkinlik Haritası Boilerplate'i Olarak Kullanım (TR)
+
+Bu backend yalnızca GençTek Atlas'a özel bir API değildir. Şehir, okul, kurum veya topluluk bazlı etkinlik haritası (activity map) projeleri için yeniden kullanılabilir bir Laravel başlangıç altyapısıdır. Buradaki "boilerplate", yeni bir projeye temel olacak hazır iskelet anlamına gelir.
+
+Bu iskelet şu tür projelere uyarlanabilir:
+
+- Okul, il veya bölge bazlı etkinlik haritası
+- Öğrenci proje atlası
+- Kurum içi etkinlik ve başvuru portalı
+- Hackathon, fuar, çalıştay veya kamp haritası
+- Şehir bazlı duyuru, başvuru ve üretim izleme paneli
+
+Backend tarafında hazır gelen tekrar kullanılabilir parçalar:
+
+| Parça | Boilerplate İçindeki Görevi |
+| --- | --- |
+| Laravel API yapısı | Harita, etkinlik, proje, başvuru, okul ve kullanıcı verilerini REST endpointleriyle sunar. |
+| Kimlik doğrulama | Laravel Sanctum ile token tabanlı kayıt, giriş ve çıkış akışı sağlar. |
+| Rol ve yetki modeli | Öğrenci, öğretmen, müdür, koordinatör, komisyon ve admin benzeri rollere ayrılabilen bir yetki zemini verir. |
+| Moderasyon akışı | Yeni etkinlik, proje, kullanıcı ve başvuruların onay bekleyen durumdan yayınlanmasına uygun yapı sunar. |
+| Konum ve okul verisi | İl, ilçe ve okul listeleriyle harita ve form seçimlerini besler. |
+| Çalışma grupları | Grup, davet kodu, görev, duyuru ve mesajlaşma gibi portal işlevleri için temel sağlar. |
+| Dosya yükleme | Etkinlik görselleri, belgeler ve prompt dosyaları için Laravel Storage tabanlı upload akışı sunar. |
+| Seed verileri | Demo etkinlik, proje, grup, şehir, ilçe ve okul verileriyle hızlı başlangıç yapılmasını sağlar. |
+
+Yeni bir activity map projesine uyarlarken genelde şu alanlar değiştirilir:
+
+- Proje adı, logo, görseller ve public asset yolları
+- Tema adları, renkleri ve kategori mantığı
+- Şehir, ilçe, okul veya kurum veri dosyaları
+- Rol adları ve hangi rolün hangi işlemi yapabileceği
+- Moderasyon kuralları, onay akışları ve dashboard özetleri
+- Demo seed verileri ve production ortamında kullanılacak gerçek veriler
+- CORS, frontend adresleri, veritabanı, dosya depolama ve mail ayarları
+
+Production kullanımı için bu repoyu doğrudan kopyalamadan önce `.env` değerleri, varsayılan demo kullanıcıları, dosya yükleme limitleri, rate limit ayarları ve rol bazlı güvenlik kontrolleri proje ihtiyacına göre yeniden gözden geçirilmelidir.
+
+## Activity Map Boilerplate Usage (EN)
+
+This backend is not only a GençTek Atlas-specific API. It is also a reusable Laravel starter backend for city, school, organization, or community-based activity map projects. In this context, "boilerplate" means a ready project skeleton that can be adapted for a new product.
+
+It can be adapted for projects such as:
+
+- School, city, or regional activity maps
+- Student project atlases
+- Internal event and application portals
+- Hackathon, fair, workshop, or camp maps
+- City-based announcement, application, and production tracking dashboards
+
+Reusable backend building blocks:
+
+| Building Block | Role in the Boilerplate |
+| --- | --- |
+| Laravel API structure | Serves map, event, project, application, school, and user data through REST endpoints. |
+| Authentication | Provides token-based registration, login, and logout with Laravel Sanctum. |
+| Role and permission model | Gives a flexible base for roles similar to student, teacher, principal, coordinator, commission, and admin. |
+| Moderation workflow | Supports publishing flows where new events, projects, users, and applications start as pending records. |
+| Location and school data | Feeds map screens and form selections with city, district, and school lists. |
+| Study groups | Provides a base for groups, invite codes, tasks, announcements, and messaging. |
+| File uploads | Uses Laravel Storage for event images, documents, and prompt files. |
+| Seed data | Enables a fast local start with demo events, projects, groups, cities, districts, and schools. |
+
+When adapting it to a new activity map project, the usual changes are:
+
+- Project name, logo, images, and public asset paths
+- Theme names, colors, and category logic
+- City, district, school, or organization data files
+- Role names and role-based permissions
+- Moderation rules, approval flows, and dashboard summaries
+- Demo seed data and real production data
+- CORS, frontend URLs, database, file storage, and mail settings
+
+Before using this repository in production, review `.env` values, default demo users, upload limits, rate limits, and role-based security checks according to the needs of the new project.
+
 ## Önemli Veri Dosyaları (TR)
 
 Bu backend bazı verileri Laravel migration ve seeder akışıyla SQL veritabanına aktarır. Aşağıdaki dosyalar uygulamanın başlangıç verisi, okul/ilçe araması ve görsel URL'lerinin çalışması için önemlidir.
